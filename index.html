@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Polusi Lingkungan - Elsa Saskia</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background: linear-gradient(120deg,#667eea,#767928,#6dd5ed);
+background-size:400% 400%;
+animation:bg 10s ease infinite;
+color:white;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+width:85%;
+margin:auto;
+padding:30px 0;
+}
+
+h1{
+text-align:center;
+font-size:40px;
+margin-bottom:10px;
+text-shadow:0 4px 15px rgba(0,0,0,0.4);
+}
+
+.nama{
+text-align:center;
+margin-bottom:30px;
+opacity:0.9;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(15px);
+border-radius:20px;
+padding:20px;
+margin:25px 0;
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+transition:0.4s;
+animation:fade 1s ease;
+}
+
+.card:hover{
+transform:translateY(-8px) scale(1.01);
+box-shadow:0 12px 30px rgba(0,0,0,0.4);
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+h2{
+margin-bottom:10px;
+color:#fff;
+}
+
+img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:15px;
+margin-bottom:10px;
+}
+
+p{
+line-height:1.7;
+color:#f1f1f1;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Berita Polusi Lingkungan</h1>
+<p class="nama">Elsa Saskia | XII PPLG 1</p>
+
+<div class="card">
+<h2>Polusi Udara</h2>
+<img src="udara.jpg">
+<p>
+Polusi udara menjadi masalah besar di lingkungan modern karena meningkatnya jumlah kendaraan bermotor,
+asap industri, serta pembakaran sampah yang masih sering dilakukan masyarakat. Udara yang kotor dapat
+menyebabkan gangguan kesehatan seperti batuk, iritasi mata, hingga penyakit pernapasan jika terjadi dalam
+waktu lama. Kesadaran menjaga udara bersih perlu dimulai dari kebiasaan kecil seperti menggunakan transportasi
+umum, menanam pohon, dan mengurangi penggunaan bahan bakar berlebihan. Lingkungan yang memiliki udara bersih
+akan membuat aktivitas belajar dan bekerja menjadi lebih nyaman serta meningkatkan kualitas hidup masyarakat.
+</p>
+</div>
+
+<div class="card">
+<h2>Pencemaran Air</h2>
+<img src="air.jpg">
+<p>
+Pencemaran air sering terjadi akibat limbah rumah tangga, sampah plastik, dan bahan kimia yang dibuang ke
+sungai tanpa pengolahan. Air yang tercemar dapat merusak ekosistem serta membahayakan kesehatan manusia
+karena mengandung bakteri dan zat berbahaya. Banyak masyarakat yang belum menyadari bahwa kebiasaan kecil
+seperti membuang sampah sembarangan dapat berdampak besar bagi lingkungan sekitar. Menjaga kebersihan air
+dapat dilakukan dengan memilah sampah, menggunakan produk ramah lingkungan, serta mendukung program pengolahan
+limbah yang benar. Air bersih sangat penting bagi kehidupan sehingga perlu dijaga bersama.
+</p>
+</div>
+
+<div class="card">
+<h2>Masalah Sampah</h2>
+<img src="tanah.jpg">
+<p>
+Sampah menjadi persoalan lingkungan yang semakin meningkat setiap hari karena penggunaan plastik sekali pakai.
+Jika tidak dikelola dengan baik, sampah dapat menyebabkan banjir, pencemaran tanah, dan menimbulkan berbagai
+penyakit. Kesadaran masyarakat untuk memilah sampah organik dan anorganik sangat diperlukan agar proses daur
+ulang dapat berjalan efektif. Menggunakan barang yang dapat dipakai ulang seperti tas kain dan botol minum
+adalah langkah kecil yang memberi dampak besar. Lingkungan yang bersih akan menciptakan suasana sehat,
+nyaman, dan indah untuk generasi sekarang maupun masa depan.
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
